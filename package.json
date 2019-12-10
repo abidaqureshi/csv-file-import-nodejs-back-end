@@ -4,8 +4,8 @@
   "description": "pipedrive csv import api",
   "main": "index.js",
   "scripts": {
-    "start": "NODE_ENV=development nodemon -w src --exec \"babel-node src --presets es2015,stage-0\"",
-    "build": "babel src -s -D -d dist --presets es2015,stage-0",
+    "start": "node init && NODE_ENV=development nodemon -w src --exec \"babel-node src --presets es2015,stage-0\"",
+    "build": "node init && babel src -s -D -d dist --presets es2015,stage-0",
     "prod": "NODE_ENV=production pm2 start dist",
     "prestart": "npm install",
     "lint": "eslint src",
